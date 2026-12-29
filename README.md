@@ -1,25 +1,14 @@
-<!--
-  GitHub Profile README
-  Repository: imkiimiw/imkiimiw
-  Keep this profile focused on real work, thoughtful engineering, and products in progress.
--->
+<!-- Animated profile header -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:312E81,100:6D5DFB&height=220&section=header&text=Kimia%20Seifi&fontSize=54&fontColor=F8FAFC&fontAlignY=38&desc=Developer%20%7C%20Product%20Builder%20%7C%20Creative%20Technologist&descAlignY=58&descSize=16&animation=fadeIn" alt="Animated profile header" />
+</div>
 
 <div align="center">
-
-# Kimia Seifi
-
-### Developer · Product Builder · Creative Technologist
-
-**Turning ideas into thoughtful digital experiences.**
-
-<p>
-  <a href="https://github.com/imkiimiw">
-    <img src="https://img.shields.io/badge/GitHub-imkiimiw-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Software%20%26%20Product%20Development-6C63FF?style=for-the-badge" alt="Software and product development" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Turning+ideas+into+thoughtful+digital+experiences.;Building+with+curiosity%2C+clarity%2C+and+purpose.;Exploring+software%2C+products%2C+and+interactive+experiences." alt="Animated introduction" />
+  <br/>
+  <a href="https://github.com/imkiimiw"><img src="https://img.shields.io/badge/GitHub-@imkiimiw-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Focus-Software%20%26%20Product%20Development-6D5DFB?style=for-the-badge" alt="Software and product development" />
   <img src="https://img.shields.io/badge/Approach-Curious%20by%20Design-0F766E?style=for-the-badge" alt="Curious by design" />
-</p>
-
 </div>
 
 ---
@@ -40,6 +29,12 @@ I value clear architecture, purposeful design, continuous learning, and the deta
 - **Continuous improvement** — refining implementation, usability, and the overall quality of each project.
 
 ## Featured project
+
+<div align="center">
+  <a href="https://github.com/imkiimiw/Mavemi">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=imkiimiw&repo=Mavemi&theme=tokyonight&hide_border=true&description_lines_count=2" alt="Mavemi repository card" />
+  </a>
+</div>
 
 ### Mavemi
 
@@ -69,6 +64,15 @@ The project is currently in its concept and discovery phase. Product direction, 
 - **Respect users.** Consider accessibility, privacy, and usability from the beginning.
 - **Be honest about progress.** Communicate what is built, what is in progress, and what is still an idea.
 
+## GitHub activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=imkiimiw&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imkiimiw&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages on GitHub" />
+  <br/>
+  <img width="92%" src="https://github-readme-streak-stats.herokuapp.com/?user=imkiimiw&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
 ## Beyond the code
 
 I’m naturally curious and enjoy learning across disciplines. I believe good products come from combining technical skills with creativity, empathy, and a willingness to keep asking better questions.
@@ -78,11 +82,10 @@ I’m always open to exchanging ideas, learning from other developers, and colla
 ---
 
 <div align="center">
-
-### Thanks for stopping by.
-
-*Curiosity starts the idea. Consistent work brings it to life.*
-
-[GitHub · @imkiimiw](https://github.com/imkiimiw)
-
+  <h3>Thanks for stopping by.</h3>
+  <i>Curiosity starts the idea. Consistent work brings it to life.</i>
+  <br/><br/>
+  <a href="https://github.com/imkiimiw">GitHub · @imkiimiw</a>
+  <br/><br/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6D5DFB,55:312E81,100:111827&height=120&section=footer" alt="Decorative animated footer" />
 </div>
